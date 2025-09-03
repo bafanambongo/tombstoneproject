@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heavenly Stones — Tombstone Parlour</title>
+  <style>
+    /* Reset */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      line-height:1.45;color:#222;background:linear-gradient(180deg,#f6fbff 0%, #eaf6ff 40%, #ffffff 100%);
+      -webkit-font-smoothing:antialiased;padding:24px;
+    }
+
+    /* Layout */
+    .container{max-width:1100px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#dfefff, #ffffff);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(30,60,90,0.08)}
+    .logo svg{width:42px;height:42px;fill:#2b6cb0}
+    h1.site-title{font-size:20px;color:#0b3b5a}
+    p.tag{font-size:12px;color:#4a6572}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin:18px 0 32px}
+    .hero-card{padding:28px;border-radius:16px;background:rgba(255,255,255,0.9);box-shadow:0 12px 30px rgba(20,60,100,0.06)}
+    .hero h2{font-size:28px;color:#083352;margin-bottom:6px}
+    .hero p{color:#355a6a;margin-bottom:12px}
+    .cta{display:inline-block;padding:10px 16px;border-radius:999px;background:#2b6cb0;color:#fff;text-decoration:none;font-weight:600}
+
+    /* Cloud motif */
+    .clouds{position:relative;height:180px;border-radius:14px;overflow:hidden}
+    .clouds::before{content:'';position:absolute;left:-10%;top:10%;width:160%;height:110%;background:radial-gradient(circle at 20% 30%, rgba(255,255,255,0.9) 0 18%, rgba(255,255,255,0.6) 19% 38%, transparent 39%);transform:translateY(-6%);}
+    .clouds img{width:100%;height:100%;object-fit:cover;opacity:0.98}
+
+    /* Products / Tombstones list */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+    .card{background:#fff;border-radius:12px;padding:14px;box-shadow:0 8px 20px rgba(20,60,100,0.04);overflow:hidden}
+    .thumb{height:160px;border-radius:10px;background:#f3f8ff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .thumb img{width:100%;height:100%;object-fit:cover}
+    .card h3{font-size:16px;color:#07283a;margin:10px 0 6px}
+    .card p{color:#4a6a78;font-size:13px}
+    .price{font-weight:700;color:#0b4866;margin-top:8px}
+
+    /* Burial & customization section */
+    .features{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .feature{flex:1;min-width:220px;padding:14px;border-radius:12px;background:linear-gradient(180deg,#fff,#f8fdff);box-shadow:inset 0 1px 0 rgba(255,255,255,0.6)}
+    .feature h4{color:#0b3b5a;margin-bottom:6px}
+    .feature p{font-size:13px;color:#4a6572}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:20px}
+    form{background:#fff;padding:16px;border-radius:12px;box-shadow:0 10px 25px rgba(20,60,100,0.04)}
+    label{display:block;font-size:13px;color:#304a54;margin-bottom:8px}
+    input[type=text], input[type=email], textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6f0f6;font-size:14px}
+    textarea{min-height:120px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:#0b6cb0;color:#fff;text-decoration:none;border:none;cursor:pointer;font-weight:600}
+    .contact-card{background:linear-gradient(135deg,#ffffff,#f1fbff);padding:18px;border-radius:12px}
+    .contact-card p{font-size:14px;color:#083352}
+
+    /* Footer */
+    footer{margin-top:28px;padding:18px;text-align:center;color:#56717f;font-size:13px}
+
+    /* Responsive */
+    @media (max-width:880px){.hero{grid-template-columns:1fr}.contact{grid-template-columns:1fr}.hero-card{order:2}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden>
+          <svg viewBox="0 0 24 24"><path d="M12 2C9 6 4 7 4 11c0 4 6 7 8 11 2-4 8-7 8-11 0-4-5-5-8-9z"/></svg>
+        </div>
+        <div>
+          <h1 class="site-title">Heavenly Stones</h1>
+          <p class="tag">Custom memorials • Burial site design • Compassionate service</p>
+        </div>
+      </div>
+      <div style="text-align:right">
+        <div style="font-size:12px;color:#315a6b">Call us: <strong>+27 67 838 3818</strong></div>
+        <div style="font-size:12px;color:#315a6b">Email:siphiwembongo@gmail.com<strong></strong></div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Beautiful memorials, crafted with care</h2>
+        <p>At [Siphiwe Mbongo], we believe that every life deserves to be remembered with dignity, respect, and care. For over [10 years], we have provided families with high-quality tombstones, memorials, and headstones that serve as lasting tributes to their loved ones.
+
+Our parlour specializes in custom tombstone design, engraving, and installation, ensuring each piece reflects the unique story of the individual it honors..</p>
+        <div class="features">
+          <div class="feature">
+            <h4>Custom engraving</h4>
+            <p>Portrait etching, icons, dates and bespoke messages carved with precision.</p>
+          </div>
+          <div class="feature">
+            <h4>Stone & finish options</h4>
+            <p>Granite, marble, sandstone — polished, honed or rustic finishes to match your taste.</p>
+          </div>
+        </div>
+        <p style="margin-top:12px"><a class="cta" href="#contact">Get a quote</a></p>
+      </div>
+
+      <aside>
+        <div class="clouds" role="img" aria-label="soft clouds and sky">
+          <!-- Replace this image with your own tombstone / hero image -->
+          <img src="images/owner.jpg" alt="heavenly sky">
+        </div>
+        <div style="margin-top:12px;background:#fff;padding:12px;border-radius:10px;box-shadow:0 8px 20px rgba(20,60,100,0.04)">
+          <strong>Address:</strong>
+          <p style="margin-top:6px;color:#39586a;font-size:14px">527 Evaton Ave, Berea, Johannesburg</p>
+          <p style="font-size:13px;color:#56717f;margin-top:8px">Open: Mon–Fri 8:00–16:30 • Sat by appointment</p>
+        </div>
+      </aside>
+    </section>
+
+    <section>
+      <h2 style="color:#083352;margin-bottom:10px">Our memorials</h2>
+      <div class="grid">
+        <!-- Example product card: replace image source with your tombstone pictures -->
+        <article class="card">
+          <div class="thumb"><img src="images/download.1.jpg" alt="Classic granite headstone"></div>
+          <h3>Classic Granite Headstone</h3>
+          <p>Polished black granite with engraved portrait panel. Available in multiple sizes.</p>
+          <div class="price">From R3,500</div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="images/download.2.jpg" alt="Rustic sandstone memorial"></div>
+          <h3>Rustic Sandstone Memorial</h3>
+          <p>Textured finish and hand-carved lettering for a natural look.</p>
+          <div class="price">From R2,200</div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="images/download.3.jpg" alt="Bench memorial"></div>
+          <h3>Memorial Bench</h3>
+          <p>Functional bench memorial for garden or cemetery use with optional plaque.</p>
+          <div class="price">From R4,250</div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><img src="images/PS006-300x300.png" alt="Granite plaque"></div>
+          <h3>Granite Plaque</h3>
+          <p>Low-profile bronze or granite plaques for family plots and ash gardens.</p>
+          <div class="price">From R1,100</div>
+        </article>
+
+      </div>
+    </section>
+
+    <section style="margin-top:22px">
+      <h2 style="color:#083352;margin-bottom:10px">Burial site planning & services</h2>
+      <div class="hero-card">
+        <p>We don't only supply headstones — we prepare burial sites, provide turfing/landscaping, kerbing and coordinate with cemeteries for permits and installation days.</p>
+        <ul style="margin-top:10px;color:#3a616f">
+          <li>Site assessment & layout</li>
+          <li>Permit & paperwork assistance</li>
+          <li>On-site installation and cleanup</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2 style="color:#083352;margin-bottom:10px">Contact & enquiries</h2>
+      <div class="contact">
+        <form action="#" onsubmit="alert('This form is a template — connect it to a backend or email service.'); return false;">
+          <label for="name">Full name</label>
+          <input id="name" type="text" placeholder="Your full name" required>
+
+          <label for="email" style="margin-top:10px">Email</label>
+          <input id="email" type="email" placeholder="siphiwembongo@gmail.com" required>
+
+          <label for="phone" style="margin-top:10px">Phone</label>
+          <input id="phone" type="text" placeholder="+27 67 838 3818">
+
+          <label for="message" style="margin-top:10px">Message / details</label>
+          <textarea id="message" placeholder="Tell us about the memorial you need"></textarea>
+
+          <div style="margin-top:12px"><button class="btn" type="submit">Send enquiry</button></div>
+        </form>
+
+        <div class="contact-card">
+          <h3 style="margin-bottom:8px;color:#083352">Visit or call</h3>
+          <p><strong>Phone:</strong> +27 67 838 3818</p>
+          <p><strong>Email:</strong> siphiwembongo@gmail.com</p>
+          <p><strong>Address:</strong> 527 Evaton Ave, Berea, Johannesburg</p>
+
+          <h4 style="margin-top:10px;color:#083352">Opening hours</h4>
+          <p>Mon–Fri 8:00–16:30<br>Sat by appointment</p>
+
+          <h4 style="margin-top:10px;color:#083352">Gallery</h4>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <img src="images/download.1.jpg" alt="thumb" style="width:64px;height:48px;object-fit:cover;border-radius:6px">
+            <img src="images/download.2.jpg" alt="thumb" style="width:64px;height:48px;object-fit:cover;border-radius:6px">
+            <img src="images/download.3.jpg" alt="thumb" style="width:64px;height:48px;object-fit:cover;border-radius:6px">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      &copy; <span id="year"></span> Heavenly Stones — Compassionate memorials & burial site services<br>
+      <small>Design / Prototype: single-file template — replace images and contact details with your business information.</small>
+    </footer>
+  </div>
+
+  <script>
+    // small helpers
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
